@@ -1,5 +1,5 @@
 
 
 
-    ## 10 **Dec:** 
-    ### **Made a branch, made changes in the branch, then merged into main**
+    # 10 Dec:
+    ### Made a branch, made changes in the branch, then merged into main
